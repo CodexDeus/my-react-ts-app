@@ -1,0 +1,203 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #f2eae1;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 16px 0;
+}
+
+.sidebar-divider {
+  width: 23px;
+  height: 0;
+  border: 2px solid #f8d442;
+  margin-right: 8px;
+  rotate: 90deg;
+}
+
+.sidebar-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  font-size: 16.5px;
+}
+
+.sidebar-avatar {
+  width: 141px !important;
+  height: 141px !important;
+  margin: 32px auto 0 auto;
+}
+
+.sidebar-name {
+  font-weight: bold;
+  margin-top: 12px;
+  text-align: center;
+}
+
+.sidebar-role {
+  color: #feaf00;
+  text-align: center;
+}
+
+.role-box {
+  background-color: #feaf00;
+  height: 44px;
+  width: 193px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 16px auto;
+  gap: 8px;
+}
+
+.logout-list {
+  margin-bottom: 0px;
+}
+
+.logout-item {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.logout-text {
+  font-weight: 500;
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* Main */
+.main-content {
+  background-color: #f8f8f8;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: flex-end;
+  background-color: #fff;
+  padding: 2%;
+}
+
+.search-input {
+  margin: 16px;
+  width: 250px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+}
+
+.header-title {
+  font-weight: bold;
+}
+
+.add-button {
+  color: #fff !important;
+  background-color: #feaf00 !important;
+  width: 199px;
+  height: 44px;
+  border-radius: 4px;
+}
+
+.add-button:hover {
+  background-color: #e89d00 !important;
+}
+
+/* Student List */
+.student-list {
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.student-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px !important;
+}
+
+.student-avatar {
+  width: 48px !important;
+  height: 48px !important;
+}
+
+.student-name {
+  font-weight: bold;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.student-email {
+  color: gray;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.student-details {
+  display: flex;
+  flex: 1;
+  justify-content: space-between;
+  margin-left: 32px;
+}
+
+.field {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.student-list-header {
+  display: flex;
+  flex: 1;
+  justify-content: space-evenly;
+  padding: 20px;
+}
+.field-email {
+  min-width: 30px;
+}
+.field-name {
+  min-width: 60px;
+}
+.field-phone {
+  min-width: 120px;
+}
+
+.field-enroll {
+  min-width: 180px;
+}
+
+.field-date {
+  min-width: 140px;
+}
+
+.actions {
+  min-width: 100px;
+  text-align: right;
+}
